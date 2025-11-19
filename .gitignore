@@ -1,0 +1,39 @@
+#Ignore OS specific files
+.DS_Store
+Thumbs.db
+
+#Python environments and dependencies
+venv/
+.venv/
+pycache/
+*.pyc
+
+#Notebook tools
+.ipynb_checkpoints
+
+#Data files (large, do not version)
+data/raw/*
+data/processed/*
+!data/README.md
+
+#Model Checkpoints (very large files)
+checkpoints/
+logs/
+
+#Inference outputs
+output/
+
+#Archive files
+*.zip
+*.tar.gz
+
+#PyTorch
+*.pth
+*.pt
+
+#Local development logs
+*.log
+
+#intellij
+.idea/
+idea/
